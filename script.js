@@ -1,6 +1,6 @@
 // IMPORTANT: Replace this with your studio WhatsApp number in international format.
 // India example: 919876543210 (no +, spaces or dashes).
-const STUDIO_WHATSAPP = "91XXXXXXXXXX";
+const STUDIO_WHATSAPP = "918054893039";
 
 document.querySelector(".menu-toggle").addEventListener("click", () => {
   const nav = document.querySelector(".nav");
